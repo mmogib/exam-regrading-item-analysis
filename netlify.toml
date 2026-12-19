@@ -1,9 +1,18 @@
+# The Regrade Tool is now part of Examazej, as "Grade & Analyze":
+#   https://shuffler.mshahrani.website/grade
+# Every address of this site forwards there for good (301). `force = true` makes the rule
+# apply even where a file exists, so no old page is served. Nothing is built any more.
 [build]
-  command = "npm run lint && npm test && npm run build"
-  publish = "out"
+  command = "echo 'Forward only: the Regrade Tool is now Grade & Analyze in Examazej'"
+  publish = "forward"
 
 [build.environment]
   NODE_VERSION = "26"
+  # Netlify adds its Next.js runtime to Next.js projects by itself; there is no Next.js build here
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
 
-[[plugins]]
-  package = "@netlify/plugin-nextjs"
+[[redirects]]
+  from = "/*"
+  to = "https://shuffler.mshahrani.website/grade"
+  status = 301
+  force = true
