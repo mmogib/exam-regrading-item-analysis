@@ -1,3 +1,7 @@
+> **This tool has moved.** The Regrade Tool is now part of Examazej as **Grade & Analyze**:
+> https://shuffler.mshahrani.website/grade (source: https://github.com/mmogib/examazej).
+> This repository is archived; 1.9.1 is its last version, and its site forwards to the new address.
+
 # KFUPM Exam Grading Tool
 
 A modern, client-side web application for re-grading MCQ-based exams and performing comprehensive item analysis. Built for the Department of Mathematics at King Fahd University of Petroleum & Minerals (KFUPM).
